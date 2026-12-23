@@ -1,0 +1,6 @@
+{
+  "name": "Tewedaj Lottery",
+  "description": "Mobile-first Telegram Mini App for online lottery ticket purchasing, live draw results, instant winner alerts, secure wallet management, responsible gaming limits, and an admin posting panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
